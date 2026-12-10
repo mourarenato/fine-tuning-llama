@@ -1,0 +1,16 @@
+# PyTorch e ecossistema travados para CUDA 12.8
+--find-links https://download.pytorch.org/whl/cu128/torch_stable.html
+torch>=2.4.0,<2.15.0
+torchvision
+torchaudio
+
+# Bibliotecas de Fine-Tuning e Otimização
+trl
+peft
+accelerate
+bitsandbytes
+xformers
+datasets
+
+# Unsloth
+git+https://github.com/unslothai/unsloth.git

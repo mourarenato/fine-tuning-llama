@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and experiment trackers
+*.log
+wandb/
+runs/
+
+# Unsloth auto-generated code cache
+unsloth_compiled_cache/
+
+# Hugging Face local cache
+.cache/
+
+# Trainer checkpoints: ignore heavy binaries, keep small metadata
+# (adapter_config.json, trainer_state.json, README.md, chat_template.jinja)
+outputs/checkpoint-*/adapter_model.safetensors
+outputs/checkpoint-*/optimizer.pt
+outputs/checkpoint-*/scheduler.pt
+outputs/checkpoint-*/rng_state.pth
+outputs/checkpoint-*/training_args.bin
+outputs/checkpoint-*/tokenizer.json
+
+# Merged model written by exportar.py (multi-GB, regenerable)
+modelo_exportado/
+
+# GGUF weights (keep the small Modelfile)
+*.gguf
